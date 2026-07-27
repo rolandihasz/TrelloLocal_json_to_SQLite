@@ -2,8 +2,8 @@ import sqlite3
 import csv
 import os
 
-db_path = r"C:\Users\Workstation\trello_full.db"
-out_dir = r"C:\Users\Workstation\trello_csv_export"
+db_path = r"C:\Users\rolan\trello_full.db"
+out_dir = r"C:\Users\rolan\trello_csv_export"
 
 os.makedirs(out_dir, exist_ok=True)
 conn = sqlite3.connect(db_path)

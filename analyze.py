@@ -17,4 +17,4 @@ def analyze_json(file_path):
             print(f"- {key}: {type(value).__name__} (value: {str(value)[:50]})")
 
 if __name__ == "__main__":
-    analyze_json(r"C:\Users\Workstation\.gemini\antigravity-ide\scratch\trello_import\lifestyle.json")
+    analyze_json(r"C:\Users\rolan\.gemini\antigravity-ide\scratch\trello_import\lifestyle.json")
